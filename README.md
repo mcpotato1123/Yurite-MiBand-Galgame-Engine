@@ -573,4 +573,4 @@ profiles.json               设备档案（尺寸 / 包名 / 版本）
 
 **0BSD**（BSD Zero Clause License），见 [LICENSE](LICENSE)。
 
-随便用、改、再发布，**不需要保留署名**。
+随便用、改、再发布、闭源、甚至商业使用，**不需要保留署名**。
